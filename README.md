@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-
-
 # E1-2
 
 # 프로젝트 개요
@@ -439,8 +436,3 @@ try-except: 숫자가 필요한 입력창에 문자나 특수문자가 들어올
 
 <img width="1017" height="732" alt="image" src="https://github.com/user-attachments/assets/2b117c4f-005d-4454-803f-b7baf38fae11" />
 
-
-
-=======
-﻿
->>>>>>> 2af0dd11d6fe7ac10cbf20af1ef84f128d17d48e
